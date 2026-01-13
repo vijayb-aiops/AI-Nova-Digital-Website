@@ -1,0 +1,5 @@
+- **Immersive Dark-Themed Visual Identity:** A high-end, professional interface for AI Nova Digital Inc. featuring a sophisticated dark aesthetic with premium typography and layout.
+- **Interactive 3D & Animated Elements:** Integration of high-performance 3D visuals and smooth scroll-based animations to demonstrate a "cutting-edge" technological edge throughout the user journey.
+- **Specialized Service Portfolio:** Dedicated sections highlighting core consulting pillars: Artificial Intelligence, Cloud Solutions, DevOps, and MLOps, with clear value propositions for each.
+- **Multi-Industry Solutions Hub:** A modular showcase demonstrating how the company’s services are applied across different vertical markets (e.g., Finance, Healthcare, Retail) to build industry-specific credibility.
+- **Professional Lead Capture System:** A streamlined inquiry and contact interface designed to facilitate high-value B2B consulting engagements and service requests.
